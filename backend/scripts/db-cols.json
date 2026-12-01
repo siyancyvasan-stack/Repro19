@@ -1,0 +1,6106 @@
+[
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "name",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "sku",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "category",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "pricePerCaseLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(12,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "unitsPerCase",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "stockCases",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "imageUrl",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "imageFileId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "description",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "reservedStock",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "productionCapacity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "minimumStockLevel",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "unitType",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "damagedStock",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "active",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelReceipt",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "FuelReceipt",
+    "COLUMN_NAME": "fuelEntryId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "FuelReceipt",
+    "COLUMN_NAME": "fileId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelReceipt",
+    "COLUMN_NAME": "fileHash",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelReceipt",
+    "COLUMN_NAME": "ocrData",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelReceipt",
+    "COLUMN_NAME": "userConfirmedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelReceipt",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "name",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "ownerName",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "phone",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "address",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "city",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "retailerCode",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "nicNumber",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "brNumber",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "whatsappNumber",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "district",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "country",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "territory",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "shopCategory",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "retailerType",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "assignedSalespersonId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('DRAFT','SUBMITTED','UNDER_REVIEW','APPROVED','REJECTED','SUSPENDED','INACTIVE')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "gpsAccuracy",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "gpsCapturedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "locationVerificationRequired",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "brVerificationStatus",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('PENDING','VERIFIED','REJECTED','NOT_PROVIDED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "productCategories",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "expectedMonthlyPurchase",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "currentSupplier",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "deliveryPreference",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "preferredVisitDays",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "shopRequirements",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "salesNotes",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "submittedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "reviewedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "reviewedById",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "reviewReason",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "latitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "longitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "allowedVisitRadiusMeters",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "routeGroup",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "active",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "outstandingBalanceLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "preferredProducts",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "requiredProducts",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "notes",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "paymentMethod",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "creditLimitLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "lastOrderAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "lastVisitAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "alternateMobile",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "email",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "paymentTerms",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(120)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelReviewComment",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "FuelReviewComment",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelReviewComment",
+    "COLUMN_NAME": "fuelEntryId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelReviewComment",
+    "COLUMN_NAME": "authorId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelReviewComment",
+    "COLUMN_NAME": "comment",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelReviewComment",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ChatRead",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "ChatRead",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ChatRead",
+    "COLUMN_NAME": "messageId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ChatRead",
+    "COLUMN_NAME": "userId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ChatRead",
+    "COLUMN_NAME": "readAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "PasskeyChallenge",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "PasskeyChallenge",
+    "COLUMN_NAME": "userId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "PasskeyChallenge",
+    "COLUMN_NAME": "challenge",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "PasskeyChallenge",
+    "COLUMN_NAME": "purpose",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "PasskeyChallenge",
+    "COLUMN_NAME": "expiresAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "PasskeyChallenge",
+    "COLUMN_NAME": "consumedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "PasskeyChallenge",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmailVerification",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "EmailVerification",
+    "COLUMN_NAME": "email",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "EmailVerification",
+    "COLUMN_NAME": "tenantSlug",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmailVerification",
+    "COLUMN_NAME": "purpose",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmailVerification",
+    "COLUMN_NAME": "codeHash",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmailVerification",
+    "COLUMN_NAME": "payload",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmailVerification",
+    "COLUMN_NAME": "attempts",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmailVerification",
+    "COLUMN_NAME": "expiresAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "EmailVerification",
+    "COLUMN_NAME": "consumedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmailVerification",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "orderId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "productId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "salespersonId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "factoryManagerId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "factoryLocation",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "destination",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('WAITING','DISPATCHED','IN_TRANSIT','ARRIVED','DELIVERED','FAILED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "dispatchedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "arrivedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "deliveredAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "failedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "failureReason",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelPhoto",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "FuelPhoto",
+    "COLUMN_NAME": "fuelEntryId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "FuelPhoto",
+    "COLUMN_NAME": "fileId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelPhoto",
+    "COLUMN_NAME": "fileHash",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelPhoto",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdempotencyReceipt",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "IdempotencyReceipt",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "IdempotencyReceipt",
+    "COLUMN_NAME": "actorId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdempotencyReceipt",
+    "COLUMN_NAME": "operation",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdempotencyReceipt",
+    "COLUMN_NAME": "clientKey",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdempotencyReceipt",
+    "COLUMN_NAME": "response",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdempotencyReceipt",
+    "COLUMN_NAME": "statusCode",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdempotencyReceipt",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdempotencyReceipt",
+    "COLUMN_NAME": "expiresAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(36)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(64)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "userId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(64)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "deviceType",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(32)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "os",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(64)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "osVersion",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(32)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "browser",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(64)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "browserVersion",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(32)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "platform",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(16)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "userAgent",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(512)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "appVersion",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(64)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "ipAddress",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(45)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "isActive",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "loginAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "lastActiveAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "loggedOutAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DeviceSession",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "ownerId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "name",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "description",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "priority",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "startsAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "dueAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "completedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AppConfig",
+    "COLUMN_NAME": "configKey",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(100)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "AppConfig",
+    "COLUMN_NAME": "configValue",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(255)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AppConfig",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AuditLog",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "bigint",
+    "COLUMN_TYPE": "bigint(20)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "AuditLog",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AuditLog",
+    "COLUMN_NAME": "actorId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AuditLog",
+    "COLUMN_NAME": "action",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AuditLog",
+    "COLUMN_NAME": "entity",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AuditLog",
+    "COLUMN_NAME": "entityId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AuditLog",
+    "COLUMN_NAME": "metadata",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AuditLog",
+    "COLUMN_NAME": "ipAddress",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AuditLog",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RawMaterial",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "RawMaterial",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "RawMaterial",
+    "COLUMN_NAME": "name",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RawMaterial",
+    "COLUMN_NAME": "sku",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RawMaterial",
+    "COLUMN_NAME": "currentQuantity",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RawMaterial",
+    "COLUMN_NAME": "minimumStock",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RawMaterial",
+    "COLUMN_NAME": "unitType",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RawMaterial",
+    "COLUMN_NAME": "supplier",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RawMaterial",
+    "COLUMN_NAME": "active",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RawMaterial",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RawMaterial",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantRolePermission",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "TenantRolePermission",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "TenantRolePermission",
+    "COLUMN_NAME": "role",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('ADMIN','MANAGER','AGENT','FACTORY_MANAGER')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantRolePermission",
+    "COLUMN_NAME": "capability",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantRolePermission",
+    "COLUMN_NAME": "enabled",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantRolePermission",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantRolePermission",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "BiometricCredential",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "BiometricCredential",
+    "COLUMN_NAME": "userId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "BiometricCredential",
+    "COLUMN_NAME": "credentialId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "BiometricCredential",
+    "COLUMN_NAME": "publicKey",
+    "DATA_TYPE": "longblob",
+    "COLUMN_TYPE": "longblob",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "BiometricCredential",
+    "COLUMN_NAME": "signCount",
+    "DATA_TYPE": "bigint",
+    "COLUMN_TYPE": "bigint(20)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "BiometricCredential",
+    "COLUMN_NAME": "deviceName",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "BiometricCredential",
+    "COLUMN_NAME": "credentialType",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "BiometricCredential",
+    "COLUMN_NAME": "transports",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "BiometricCredential",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "BiometricCredential",
+    "COLUMN_NAME": "lastUsedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "BiometricCredential",
+    "COLUMN_NAME": "revokedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "shopId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "agentId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "visitedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "departedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "latitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "longitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "accuracy",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "notes",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "purpose",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "productsDiscussed",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "checkoutLatitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "checkoutLongitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "checkoutAccuracy",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "durationMinutes",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "orderCreated",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "distanceFromShopMeters",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "outsideRetailerLocation",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "visitStatus",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "followUpRequired",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "geofenceExceptionReason",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('GPS_INACCURATE','SHOP_ENTRANCE_MOVED','ROADSIDE_MEETING')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "geofenceExceptionNote",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "geofenceExceptionStatus",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('PENDING','APPROVED','REJECTED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "geofenceExceptionReviewedById",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "geofenceExceptionReviewedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "clientOperationId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "checkoutClientOperationId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "routeStopId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "projectId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "assigneeId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "createdById",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "title",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "description",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "priority",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "dueAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "completedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RouteStop",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "RouteStop",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "RouteStop",
+    "COLUMN_NAME": "routePlanId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "RouteStop",
+    "COLUMN_NAME": "shopId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "RouteStop",
+    "COLUMN_NAME": "sequence",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RouteStop",
+    "COLUMN_NAME": "plannedArrivalTime",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RouteStop",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('PENDING','VISITED','MISSED','SKIPPED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RouteStop",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RouteStop",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "agentId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "attendanceId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "episodeKey",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "latitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "longitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "idleStartedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "lastMovementAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "lastGpsAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "battery",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "suppressedByShopId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "notifiedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "resolvedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "shopId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "fileId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "type",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('NIC_FRONT','NIC_BACK','BR_CERTIFICATE','SHOP_FRONT','BUSINESS_LICENSE','OTHER')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('PENDING','VERIFIED','REJECTED','NOT_PROVIDED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "captureLatitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "captureLongitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "capturedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopDocument",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopDocument",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopDocument",
+    "COLUMN_NAME": "shopId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopDocument",
+    "COLUMN_NAME": "fileId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopDocument",
+    "COLUMN_NAME": "type",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('NIC_FRONT','NIC_BACK','BR_CERTIFICATE','SHOP_FRONT','BUSINESS_LICENSE','OTHER')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopDocument",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('PENDING','VERIFIED','REJECTED','NOT_PROVIDED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopDocument",
+    "COLUMN_NAME": "captureLatitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopDocument",
+    "COLUMN_NAME": "captureLongitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopDocument",
+    "COLUMN_NAME": "capturedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopDocument",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopDocument",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "salesOrderId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "productId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "requiredQuantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "producedQuantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "rejectedQuantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "damagedQuantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "targetQuantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "startDate",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "expectedFinishAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "completedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "priority",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('WAITING','IN_PROGRESS','PAUSED','QUALITY_CHECK','COMPLETED','REJECTED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "notes",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "managerId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "month",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "companyAmount",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "salespersonId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "vehicleId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "dailyLimit",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "weeklyLimit",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "monthlyLimit",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "literLimit",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelPhoto",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "DailyFuelPhoto",
+    "COLUMN_NAME": "recordId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "DailyFuelPhoto",
+    "COLUMN_NAME": "kind",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('OPENING','CLOSING')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelPhoto",
+    "COLUMN_NAME": "fileId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "DailyFuelPhoto",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "name",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "employeeId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "profileImage",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "phone",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "department",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('WORKING','ON_BREAK','OFF_SHIFT','ABSENT')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "currentTask",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "workload",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "bigint",
+    "COLUMN_TYPE": "bigint(20)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "agentId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "attendanceId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "clientPointId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "latitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "longitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "accuracy",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "heading",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "speedKmH",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "altitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "battery",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "shiftStatus",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "segmentDistanceMeters",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "retainedForDistance",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "distanceExclusionReason",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "deviceRecordedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "recordedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "vehicleNumber",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "vehicleType",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "fuelType",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('PETROL','DIESEL','OTHER')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "tankCapacity",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "expectedKmL",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "minimumKmL",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "maximumKmL",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "currentOdometer",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "assignedToId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "active",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmergencyContact",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "EmergencyContact",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "EmergencyContact",
+    "COLUMN_NAME": "name",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmergencyContact",
+    "COLUMN_NAME": "phone",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmergencyContact",
+    "COLUMN_NAME": "relationship",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmergencyContact",
+    "COLUMN_NAME": "priority",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmergencyContact",
+    "COLUMN_NAME": "active",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmergencyContact",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "EmergencyContact",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "userId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "token",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "provider",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "platform",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "deviceName",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "enabled",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "lastSeenAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "productionOrderId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "factoryMemberId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "title",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "priority",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "assignedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "completedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "notes",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectMilestone",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "ProjectMilestone",
+    "COLUMN_NAME": "projectId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ProjectMilestone",
+    "COLUMN_NAME": "title",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectMilestone",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectMilestone",
+    "COLUMN_NAME": "dueAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectMilestone",
+    "COLUMN_NAME": "completedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectMilestone",
+    "COLUMN_NAME": "sortOrder",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectMilestone",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ProjectMilestone",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "productId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "type",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('STOCK_IN','STOCK_OUT','RESERVE','RELEASE','DAMAGE','ADJUSTMENT')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "balanceAfter",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "referenceType",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "referenceId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "notes",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "actorId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "broadcast_receipts",
+    "COLUMN_NAME": "broadcastId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "broadcast_receipts",
+    "COLUMN_NAME": "agentId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "broadcast_receipts",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "broadcast_receipts",
+    "COLUMN_NAME": "deliveredAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "broadcast_receipts",
+    "COLUMN_NAME": "readAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "senderId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "recipientId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "broadcast",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "type",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "content",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "attachmentKey",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "attachmentName",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "attachmentMime",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "urgent",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "OrderItem",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "OrderItem",
+    "COLUMN_NAME": "orderId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "OrderItem",
+    "COLUMN_NAME": "productId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "OrderItem",
+    "COLUMN_NAME": "cases",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "OrderItem",
+    "COLUMN_NAME": "unitPrice",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(12,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "OrderItem",
+    "COLUMN_NAME": "totalAmount",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "broadcast_messages",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "broadcast_messages",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "broadcast_messages",
+    "COLUMN_NAME": "senderId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "broadcast_messages",
+    "COLUMN_NAME": "messageText",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "broadcast_messages",
+    "COLUMN_NAME": "attachmentUrl",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "broadcast_messages",
+    "COLUMN_NAME": "voiceNoteUrl",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "broadcast_messages",
+    "COLUMN_NAME": "attachmentName",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "broadcast_messages",
+    "COLUMN_NAME": "attachmentMime",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "broadcast_messages",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Notification",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "Notification",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Notification",
+    "COLUMN_NAME": "userId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Notification",
+    "COLUMN_NAME": "type",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Notification",
+    "COLUMN_NAME": "title",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Notification",
+    "COLUMN_NAME": "message",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Notification",
+    "COLUMN_NAME": "readAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Notification",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "salespersonId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "vehicleId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "maximumLiters",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "maximumAmount",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "validFrom",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "validUntil",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "approvedFuelType",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('PETROL','DIESEL','OTHER')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "tokenHash",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "singleUse",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "usedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "createdById",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "salespersonId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "vehicleId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "fuelType",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('PETROL','DIESEL','OTHER')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "liters",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "pricePerLiter",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(12,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "totalAmount",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "fuelStation",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "receiptNumber",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "odometerReading",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "paymentMethod",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "notes",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "purchasedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "latitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "longitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "gpsAccuracy",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "gpsCapturedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "stationLatitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "stationLongitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "stationDistanceMeters",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "gpsStatus",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('GPS_MATCH','GPS_NEARBY','GPS_MISMATCH','GPS_UNAVAILABLE')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('DRAFT','SUBMITTED','VERIFIED','UNDER_REVIEW','APPROVED','REJECTED','FLAGGED','REIMBURSED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "anomalyStatus",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('NORMAL','REVIEW_REQUIRED','HIGH_VARIANCE','DUPLICATE_SUSPECTED','GPS_MISMATCH','BUDGET_EXCEEDED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "odometerDistance",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "gpsDistance",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "efficiencyKmL",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "litersPer100Km",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "costPerKm",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "expectedFuel",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "variancePercent",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "qrRawValue",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "qrExtractedData",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "qrHash",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "qrVerified",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "qrStatus",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('VERIFIED','INVALID','DUPLICATE','UNVERIFIED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "qrScannedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "authorizationId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "reviewedById",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "reviewedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "reviewComment",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "dailyFuelRecordId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "email",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "passwordHash",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "name",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "role",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('ADMIN','MANAGER','AGENT','FACTORY_MANAGER')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('ACTIVE','SUSPENDED','INVITED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "employeeCode",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "avatarUrl",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "phone",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "whatsappNumber",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "region",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "agentId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "visitId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "eventType",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "occurredAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "latitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "longitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "entityType",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "entityId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "sourceKey",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "metadata",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "agentId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "visitId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "attendanceId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "requestedCheckOutAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "reason",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('PENDING','APPROVED','REJECTED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "reviewedById",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "reviewedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "reviewNote",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ActivityCorrectionRequest",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "gpsTrackingEnabled",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "gpsUpdateIntervalSeconds",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "gpsAccuracyThresholdMeters",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "gpsMinimumMovementMeters",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "gpsRetentionDays",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "attendanceRequireGps",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "attendanceLateGraceMinutes",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "attendanceAllowManualEdits",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "workingStart",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "workingEnd",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "timezone",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "phoneCountryCode",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "supportWhatsappNumber",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "workingDays",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "geofenceEnabled",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "geofenceRadiusMeters",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "geofenceBlockOutside",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "commissionEnabled",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "commissionRatePercent",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(5,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "commissionMinimumRevenueLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "sessionTimeoutMinutes",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "requirePasskeyForManagers",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "notifyLateArrival",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "notifyGeofenceViolation",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "notifyDailySummary",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "emailNotificationsEnabled",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "mapProvider",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "routingProvider",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "webhookEnabled",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "webhookUrl",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "updatedById",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "playStoreUrl",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(512)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "appStoreUrl",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(512)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "appGalleryUrl",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(500)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AttendanceBreak",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "AttendanceBreak",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AttendanceBreak",
+    "COLUMN_NAME": "attendanceId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AttendanceBreak",
+    "COLUMN_NAME": "agentId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AttendanceBreak",
+    "COLUMN_NAME": "startedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AttendanceBreak",
+    "COLUMN_NAME": "endedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AttendanceBreak",
+    "COLUMN_NAME": "distanceKm",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AttendanceBreak",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "invoiceNumber",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "orderId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "shopId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "salespersonId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "subtotalLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "taxLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "totalLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "paidLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('PAID','PENDING','PARTIAL','OVERDUE')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "issuedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "dueAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FuelQrEvidence",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "FuelQrEvidence",
+    "COLUMN_NAME": "fuelEntryId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "FuelQrEvidence",
+    "COLUMN_NAME": "fileId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelQrEvidence",
+    "COLUMN_NAME": "fileHash",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FuelQrEvidence",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisitImage",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisitImage",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisitImage",
+    "COLUMN_NAME": "shopId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisitImage",
+    "COLUMN_NAME": "shopVisitId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisitImage",
+    "COLUMN_NAME": "fileId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisitImage",
+    "COLUMN_NAME": "url",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisitImage",
+    "COLUMN_NAME": "type",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(50)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisitImage",
+    "COLUMN_NAME": "isPrimary",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisitImage",
+    "COLUMN_NAME": "displayOrder",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisitImage",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopVisitImage",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "agentId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "date",
+    "DATA_TYPE": "date",
+    "COLUMN_TYPE": "date",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "checkInAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "checkInLat",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "checkInLng",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "checkInAccuracy",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "checkOutAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "checkOutLat",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "checkOutLng",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "checkOutAccuracy",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "distanceKm",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "workDistanceKm",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "breakDistanceKm",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "averageSpeedKmH",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "maximumSpeedKmH",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "totalStops",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "totalIdleMinutes",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "gpsCoverage",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "gpsDelayCount",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "longestGpsGapSec",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('PRESENT','LATE','HALF_DAY')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ContactAssignment",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "ContactAssignment",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ContactAssignment",
+    "COLUMN_NAME": "userAId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ContactAssignment",
+    "COLUMN_NAME": "userBId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ContactAssignment",
+    "COLUMN_NAME": "type",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('SALES_MANAGER','SALES_FACTORY_MANAGER','MANAGER_FACTORY_MANAGER')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ContactAssignment",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ContactAssignment",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "agentId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "shopId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "shopVisitId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "shopName",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "shopAddress",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "paymentTerm",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('PENDING','APPROVED','PRODUCTION_REQUIRED','IN_PRODUCTION','QUALITY_CHECK','READY','DISPATCHED','DELIVERED','CANCELLED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "totalAmountLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "remarks",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "priority",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "expectedReadyAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "clientOperationId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "agentId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "date",
+    "DATA_TYPE": "date",
+    "COLUMN_TYPE": "date",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "territory",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "startLabel",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "startLatitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "startLongitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "plannedDistanceKm",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "salesTargetLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "collectionTargetLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('DRAFT','PUBLISHED','IN_PROGRESS','COMPLETED','CANCELLED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "shopId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "visitId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "fileId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "url",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "type",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(50)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "isPrimary",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "displayOrder",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Tenant",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "Tenant",
+    "COLUMN_NAME": "name",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Tenant",
+    "COLUMN_NAME": "slug",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "Tenant",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Tenant",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiActionProposal",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "AiActionProposal",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AiActionProposal",
+    "COLUMN_NAME": "requestedBy",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiActionProposal",
+    "COLUMN_NAME": "action",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiActionProposal",
+    "COLUMN_NAME": "summary",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiActionProposal",
+    "COLUMN_NAME": "payload",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiActionProposal",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiActionProposal",
+    "COLUMN_NAME": "confirmedBy",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiActionProposal",
+    "COLUMN_NAME": "confirmedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiActionProposal",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "invoiceId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "amountLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "method",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "reference",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "paidAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "recordedById",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "clientOperationId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "salespersonId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "vehicleId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "recordDate",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "openingFuelLiters",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "openingOdometer",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "openingLatitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "openingLongitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "openingGpsAccuracy",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "openedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "closingFuelLiters",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "closingOdometer",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "closingLatitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "closingLongitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "closingGpsAccuracy",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "closedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "fuelAddedLiters",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "distanceTravelled",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "fuelUsedLiters",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "fuelEfficiencyKmL",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('OPEN','CLOSED','FLAGGED')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "anomalyReasons",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiMessage",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "AiMessage",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AiMessage",
+    "COLUMN_NAME": "userId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiMessage",
+    "COLUMN_NAME": "role",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiMessage",
+    "COLUMN_NAME": "content",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiMessage",
+    "COLUMN_NAME": "context",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiMessage",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AiMessage",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FileAsset",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "FileAsset",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FileAsset",
+    "COLUMN_NAME": "uploadedById",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FileAsset",
+    "COLUMN_NAME": "originalName",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FileAsset",
+    "COLUMN_NAME": "storageKey",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FileAsset",
+    "COLUMN_NAME": "storageProvider",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FileAsset",
+    "COLUMN_NAME": "publicUrl",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FileAsset",
+    "COLUMN_NAME": "mimeType",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FileAsset",
+    "COLUMN_NAME": "sizeBytes",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FileAsset",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "agentId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "type",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "severity",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "latitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "longitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "accuracy",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "battery",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "description",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "photoKeys",
+    "DATA_TYPE": "longtext",
+    "COLUMN_TYPE": "longtext",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "alertStartedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "lastGpsAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "resolvedBy",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "resolvedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "resolutionNote",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "archivedBy",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "archivedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "archiveReason",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "deletedBy",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "deletedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "deleteReason",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "userId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "tokenHash",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "expiresAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "revokedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "familyId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "replacedByHash",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "reuseDetectedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "clientType",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "userAgent",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "ipAddress",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "passkeyCredentialId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "userId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "UNI"
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "vehicleNo",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "routeAssigned",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "destinationName",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "destinationAddress",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "destinationLat",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "destinationLng",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "assignedBy",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "assignedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "enum",
+    "COLUMN_TYPE": "enum('ACTIVE','ON_BREAK','OFFLINE')",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "batteryLevel",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "lastSeenAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "shiftActive",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "socketConnected",
+    "DATA_TYPE": "tinyint",
+    "COLUMN_TYPE": "tinyint(1)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "lastHeartbeatAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "lastLocationAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "locationPermission",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "latitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "longitude",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "lastSpeedKmH",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "trackingState",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "trackingStateAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "appState",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "appStateAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "lastMovementAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "idleSince",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "idleAnchorLat",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "idleAnchorLng",
+    "DATA_TYPE": "double",
+    "COLUMN_TYPE": "double",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Payment",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Payment",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Payment",
+    "COLUMN_NAME": "invoiceId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Payment",
+    "COLUMN_NAME": "amountLkr",
+    "DATA_TYPE": "decimal",
+    "COLUMN_TYPE": "decimal(14,2)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Payment",
+    "COLUMN_NAME": "method",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Payment",
+    "COLUMN_NAME": "reference",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Payment",
+    "COLUMN_NAME": "paidAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Payment",
+    "COLUMN_NAME": "recordedById",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Payment",
+    "COLUMN_NAME": "clientOperationId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "Payment",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "id",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "PRI"
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "tenantId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "memberId",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": "MUL"
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "date",
+    "DATA_TYPE": "date",
+    "COLUMN_TYPE": "date",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "punchInAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "punchOutAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "breakStartedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "breakMinutes",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "status",
+    "DATA_TYPE": "varchar",
+    "COLUMN_TYPE": "varchar(191)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "createdAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "updatedAt",
+    "DATA_TYPE": "datetime",
+    "COLUMN_TYPE": "datetime(3)",
+    "COLUMN_KEY": ""
+  }
+]

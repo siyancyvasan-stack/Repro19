@@ -1,0 +1,912 @@
+[
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "imageFileId",
+    "CONSTRAINT_NAME": "Product_imageFileId_fkey",
+    "REFERENCED_TABLE_NAME": "FileAsset",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Product",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "Product_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelReceipt",
+    "COLUMN_NAME": "fileId",
+    "CONSTRAINT_NAME": "FuelReceipt_fileId_fkey",
+    "REFERENCED_TABLE_NAME": "FileAsset",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelReceipt",
+    "COLUMN_NAME": "fuelEntryId",
+    "CONSTRAINT_NAME": "FuelReceipt_fuelEntryId_fkey",
+    "REFERENCED_TABLE_NAME": "FuelEntry",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "assignedSalespersonId",
+    "CONSTRAINT_NAME": "Shop_assignedSalespersonId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "reviewedById",
+    "CONSTRAINT_NAME": "Shop_reviewedById_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Shop",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "Shop_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelReviewComment",
+    "COLUMN_NAME": "authorId",
+    "CONSTRAINT_NAME": "FuelReviewComment_authorId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelReviewComment",
+    "COLUMN_NAME": "fuelEntryId",
+    "CONSTRAINT_NAME": "FuelReviewComment_fuelEntryId_fkey",
+    "REFERENCED_TABLE_NAME": "FuelEntry",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelReviewComment",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "FuelReviewComment_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ChatRead",
+    "COLUMN_NAME": "messageId",
+    "CONSTRAINT_NAME": "ChatRead_messageId_fkey",
+    "REFERENCED_TABLE_NAME": "ChatMessage",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ChatRead",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "ChatRead_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "PasskeyChallenge",
+    "COLUMN_NAME": "userId",
+    "CONSTRAINT_NAME": "PasskeyChallenge_userId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "factoryManagerId",
+    "CONSTRAINT_NAME": "Dispatch_factoryManagerId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "orderId",
+    "CONSTRAINT_NAME": "Dispatch_orderId_fkey",
+    "REFERENCED_TABLE_NAME": "Order",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "productId",
+    "CONSTRAINT_NAME": "Dispatch_productId_fkey",
+    "REFERENCED_TABLE_NAME": "Product",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "salespersonId",
+    "CONSTRAINT_NAME": "Dispatch_salespersonId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Dispatch",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "Dispatch_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelPhoto",
+    "COLUMN_NAME": "fileId",
+    "CONSTRAINT_NAME": "FuelPhoto_fileId_fkey",
+    "REFERENCED_TABLE_NAME": "FileAsset",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelPhoto",
+    "COLUMN_NAME": "fuelEntryId",
+    "CONSTRAINT_NAME": "FuelPhoto_fuelEntryId_fkey",
+    "REFERENCED_TABLE_NAME": "FuelEntry",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "ownerId",
+    "CONSTRAINT_NAME": "Project_ownerId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Project",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "Project_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AuditLog",
+    "COLUMN_NAME": "actorId",
+    "CONSTRAINT_NAME": "AuditLog_actorId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AuditLog",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "AuditLog_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "RawMaterial",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "RawMaterial_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "TenantRolePermission",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "TenantRolePermission_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "BiometricCredential",
+    "COLUMN_NAME": "userId",
+    "CONSTRAINT_NAME": "BiometricCredential_userId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "agentId",
+    "CONSTRAINT_NAME": "ShopVisit_agentId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "routeStopId",
+    "CONSTRAINT_NAME": "ShopVisit_routeStopId_fkey",
+    "REFERENCED_TABLE_NAME": "RouteStop",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "shopId",
+    "CONSTRAINT_NAME": "ShopVisit_shopId_fkey",
+    "REFERENCED_TABLE_NAME": "Shop",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ShopVisit",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "ShopVisit_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "assigneeId",
+    "CONSTRAINT_NAME": "ProjectTask_assigneeId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "createdById",
+    "CONSTRAINT_NAME": "ProjectTask_createdById_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "projectId",
+    "CONSTRAINT_NAME": "ProjectTask_projectId_fkey",
+    "REFERENCED_TABLE_NAME": "Project",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ProjectTask",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "ProjectTask_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "RouteStop",
+    "COLUMN_NAME": "routePlanId",
+    "CONSTRAINT_NAME": "RouteStop_routePlanId_fkey",
+    "REFERENCED_TABLE_NAME": "AgentRoutePlan",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "RouteStop",
+    "COLUMN_NAME": "shopId",
+    "CONSTRAINT_NAME": "RouteStop_shopId_fkey",
+    "REFERENCED_TABLE_NAME": "Shop",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "RouteStop",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "RouteStop_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "agentId",
+    "CONSTRAINT_NAME": "IdleAlert_agentId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "attendanceId",
+    "CONSTRAINT_NAME": "IdleAlert_attendanceId_fkey",
+    "REFERENCED_TABLE_NAME": "Attendance",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "IdleAlert",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "IdleAlert_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "fileId",
+    "CONSTRAINT_NAME": "RetailerDocument_fileId_fkey",
+    "REFERENCED_TABLE_NAME": "FileAsset",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "shopId",
+    "CONSTRAINT_NAME": "RetailerDocument_shopId_fkey",
+    "REFERENCED_TABLE_NAME": "Shop",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "RetailerDocument",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "RetailerDocument_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "managerId",
+    "CONSTRAINT_NAME": "ProductionOrder_managerId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "productId",
+    "CONSTRAINT_NAME": "ProductionOrder_productId_fkey",
+    "REFERENCED_TABLE_NAME": "Product",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "salesOrderId",
+    "CONSTRAINT_NAME": "ProductionOrder_salesOrderId_fkey",
+    "REFERENCED_TABLE_NAME": "Order",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ProductionOrder",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "ProductionOrder_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "FuelBudget_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelBudget",
+    "COLUMN_NAME": "vehicleId",
+    "CONSTRAINT_NAME": "FuelBudget_vehicleId_fkey",
+    "REFERENCED_TABLE_NAME": "Vehicle",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "DailyFuelPhoto",
+    "COLUMN_NAME": "fileId",
+    "CONSTRAINT_NAME": "DailyFuelPhoto_fileId_fkey",
+    "REFERENCED_TABLE_NAME": "FileAsset",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "DailyFuelPhoto",
+    "COLUMN_NAME": "recordId",
+    "CONSTRAINT_NAME": "DailyFuelPhoto_recordId_fkey",
+    "REFERENCED_TABLE_NAME": "DailyFuelRecord",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FactoryMember",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "FactoryMember_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "agentId",
+    "CONSTRAINT_NAME": "LocationPing_agentId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "attendanceId",
+    "CONSTRAINT_NAME": "LocationPing_attendanceId_fkey",
+    "REFERENCED_TABLE_NAME": "Attendance",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "LocationPing",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "LocationPing_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "assignedToId",
+    "CONSTRAINT_NAME": "Vehicle_assignedToId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Vehicle",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "Vehicle_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "EmergencyContact",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "EmergencyContact_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "MobileDevice_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "MobileDevice",
+    "COLUMN_NAME": "userId",
+    "CONSTRAINT_NAME": "MobileDevice_userId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "factoryMemberId",
+    "CONSTRAINT_NAME": "ProductionTask_factoryMemberId_fkey",
+    "REFERENCED_TABLE_NAME": "FactoryMember",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "productionOrderId",
+    "CONSTRAINT_NAME": "ProductionTask_productionOrderId_fkey",
+    "REFERENCED_TABLE_NAME": "ProductionOrder",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ProductionTask",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "ProductionTask_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ProjectMilestone",
+    "COLUMN_NAME": "projectId",
+    "CONSTRAINT_NAME": "ProjectMilestone_projectId_fkey",
+    "REFERENCED_TABLE_NAME": "Project",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "productId",
+    "CONSTRAINT_NAME": "InventoryMovement_productId_fkey",
+    "REFERENCED_TABLE_NAME": "Product",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "InventoryMovement",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "InventoryMovement_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "broadcast_receipts",
+    "COLUMN_NAME": "broadcastId",
+    "CONSTRAINT_NAME": "broadcast_receipts_broadcastId_fkey",
+    "REFERENCED_TABLE_NAME": "broadcast_messages",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "broadcast_receipts",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "broadcast_receipts_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ChatMessage",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "ChatMessage_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "OrderItem",
+    "COLUMN_NAME": "orderId",
+    "CONSTRAINT_NAME": "OrderItem_orderId_fkey",
+    "REFERENCED_TABLE_NAME": "Order",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "OrderItem",
+    "COLUMN_NAME": "productId",
+    "CONSTRAINT_NAME": "OrderItem_productId_fkey",
+    "REFERENCED_TABLE_NAME": "Product",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "broadcast_messages",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "broadcast_messages_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Notification",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "Notification_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Notification",
+    "COLUMN_NAME": "userId",
+    "CONSTRAINT_NAME": "Notification_userId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "createdById",
+    "CONSTRAINT_NAME": "FuelAuthorization_createdById_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "salespersonId",
+    "CONSTRAINT_NAME": "FuelAuthorization_salespersonId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "FuelAuthorization_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelAuthorization",
+    "COLUMN_NAME": "vehicleId",
+    "CONSTRAINT_NAME": "FuelAuthorization_vehicleId_fkey",
+    "REFERENCED_TABLE_NAME": "Vehicle",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "authorizationId",
+    "CONSTRAINT_NAME": "FuelEntry_authorizationId_fkey",
+    "REFERENCED_TABLE_NAME": "FuelAuthorization",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "dailyFuelRecordId",
+    "CONSTRAINT_NAME": "FuelEntry_dailyFuelRecordId_fkey",
+    "REFERENCED_TABLE_NAME": "DailyFuelRecord",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "reviewedById",
+    "CONSTRAINT_NAME": "FuelEntry_reviewedById_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "salespersonId",
+    "CONSTRAINT_NAME": "FuelEntry_salespersonId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "FuelEntry_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelEntry",
+    "COLUMN_NAME": "vehicleId",
+    "CONSTRAINT_NAME": "FuelEntry_vehicleId_fkey",
+    "REFERENCED_TABLE_NAME": "Vehicle",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "User",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "User_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "agentId",
+    "CONSTRAINT_NAME": "AgentActivity_agentId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "AgentActivity_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AgentActivity",
+    "COLUMN_NAME": "visitId",
+    "CONSTRAINT_NAME": "AgentActivity_visitId_fkey",
+    "REFERENCED_TABLE_NAME": "ShopVisit",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "TenantSettings",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "TenantSettings_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AttendanceBreak",
+    "COLUMN_NAME": "agentId",
+    "CONSTRAINT_NAME": "AttendanceBreak_agentId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AttendanceBreak",
+    "COLUMN_NAME": "attendanceId",
+    "CONSTRAINT_NAME": "AttendanceBreak_attendanceId_fkey",
+    "REFERENCED_TABLE_NAME": "Attendance",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AttendanceBreak",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "AttendanceBreak_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "orderId",
+    "CONSTRAINT_NAME": "Invoice_orderId_fkey",
+    "REFERENCED_TABLE_NAME": "Order",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "salespersonId",
+    "CONSTRAINT_NAME": "Invoice_salespersonId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "shopId",
+    "CONSTRAINT_NAME": "Invoice_shopId_fkey",
+    "REFERENCED_TABLE_NAME": "Shop",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Invoice",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "Invoice_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelQrEvidence",
+    "COLUMN_NAME": "fileId",
+    "CONSTRAINT_NAME": "FuelQrEvidence_fileId_fkey",
+    "REFERENCED_TABLE_NAME": "FileAsset",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FuelQrEvidence",
+    "COLUMN_NAME": "fuelEntryId",
+    "CONSTRAINT_NAME": "FuelQrEvidence_fuelEntryId_fkey",
+    "REFERENCED_TABLE_NAME": "FuelEntry",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "agentId",
+    "CONSTRAINT_NAME": "Attendance_agentId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Attendance",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "Attendance_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ContactAssignment",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "ContactAssignment_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ContactAssignment",
+    "COLUMN_NAME": "userAId",
+    "CONSTRAINT_NAME": "ContactAssignment_userAId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ContactAssignment",
+    "COLUMN_NAME": "userBId",
+    "CONSTRAINT_NAME": "ContactAssignment_userBId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "agentId",
+    "CONSTRAINT_NAME": "Order_agentId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "shopId",
+    "CONSTRAINT_NAME": "Order_shopId_fkey",
+    "REFERENCED_TABLE_NAME": "Shop",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "shopVisitId",
+    "CONSTRAINT_NAME": "Order_shopVisitId_fkey",
+    "REFERENCED_TABLE_NAME": "ShopVisit",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "Order",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "Order_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "agentId",
+    "CONSTRAINT_NAME": "AgentRoutePlan_agentId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AgentRoutePlan",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "AgentRoutePlan_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "fileId",
+    "CONSTRAINT_NAME": "ShopImage_fileId_fkey",
+    "REFERENCED_TABLE_NAME": "FileAsset",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "shopId",
+    "CONSTRAINT_NAME": "ShopImage_shopId_fkey",
+    "REFERENCED_TABLE_NAME": "Shop",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "ShopImage_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "ShopImage",
+    "COLUMN_NAME": "visitId",
+    "CONSTRAINT_NAME": "ShopImage_visitId_fkey",
+    "REFERENCED_TABLE_NAME": "ShopVisit",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AiActionProposal",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "AiActionProposal_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "invoiceId",
+    "CONSTRAINT_NAME": "InvoicePayment_invoiceId_fkey",
+    "REFERENCED_TABLE_NAME": "Invoice",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "recordedById",
+    "CONSTRAINT_NAME": "InvoicePayment_recordedById_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "InvoicePayment",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "InvoicePayment_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "salespersonId",
+    "CONSTRAINT_NAME": "DailyFuelRecord_salespersonId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "DailyFuelRecord_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "DailyFuelRecord",
+    "COLUMN_NAME": "vehicleId",
+    "CONSTRAINT_NAME": "DailyFuelRecord_vehicleId_fkey",
+    "REFERENCED_TABLE_NAME": "Vehicle",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AiMessage",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "AiMessage_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FileAsset",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "FileAsset_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FileAsset",
+    "COLUMN_NAME": "uploadedById",
+    "CONSTRAINT_NAME": "FileAsset_uploadedById_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "SafetyEvent",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "SafetyEvent_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "passkeyCredentialId",
+    "CONSTRAINT_NAME": "RefreshToken_passkeyCredentialId_fkey",
+    "REFERENCED_TABLE_NAME": "BiometricCredential",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "RefreshToken",
+    "COLUMN_NAME": "userId",
+    "CONSTRAINT_NAME": "RefreshToken_userId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "AgentProfile",
+    "COLUMN_NAME": "userId",
+    "CONSTRAINT_NAME": "AgentProfile_userId_fkey",
+    "REFERENCED_TABLE_NAME": "User",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "memberId",
+    "CONSTRAINT_NAME": "FactoryAttendance_memberId_fkey",
+    "REFERENCED_TABLE_NAME": "FactoryMember",
+    "REFERENCED_COLUMN_NAME": "id"
+  },
+  {
+    "TABLE_NAME": "FactoryAttendance",
+    "COLUMN_NAME": "tenantId",
+    "CONSTRAINT_NAME": "FactoryAttendance_tenantId_fkey",
+    "REFERENCED_TABLE_NAME": "Tenant",
+    "REFERENCED_COLUMN_NAME": "id"
+  }
+]
