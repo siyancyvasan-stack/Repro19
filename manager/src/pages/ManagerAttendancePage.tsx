@@ -30,9 +30,18 @@ export const ManagerAttendancePage: React.FC = () => {
   const { showToast } = useToast();
 
   useEffect(() => {
-    loadAttendance([])
-      .then(setAttendance)
-      .catch(() => undefined);
+    let disposed = false;
+    const refresh = () => loadAttendance([]).then((records) => {
+      if (!disposed) setAttendance(records);
+    }).catch(() => undefined);
+    void refresh();
+    const timer = window.setInterval(refresh, 15_000);
+    window.addEventListener("reproutes:attendance-changed", refresh);
+    return () => {
+      disposed = true;
+      window.clearInterval(timer);
+      window.removeEventListener("reproutes:attendance-changed", refresh);
+    };
   }, []);
 
   const totalPages = Math.max(1, Math.ceil(attendance.length / rowsPerPage));

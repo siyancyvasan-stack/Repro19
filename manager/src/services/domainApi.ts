@@ -313,16 +313,20 @@ export const deleteOrder = (id: string) =>
 export const loadAttendance = async (fallback: AttendanceRecord[] = []) => {
   if (!isBackendConfigured) return fallback;
   const rows = await apiRequest<any[]>('/api/v1/attendance');
+  const dateValue = (value: unknown) => {
+    const raw = String(value ?? '');
+    return /^\d{4}-\d{2}-\d{2}$/.test(raw) ? raw : raw.slice(0, 10);
+  };
   return rows.map((item) => ({
     id: item.id, agentId: item.agentId, agentName: item.agent?.name ?? item.agent_name ?? '',
-    date: String(item.date).slice(0, 10),
+    date: dateValue(item.date),
     checkInTime: item.checkInAt ? new Date(item.checkInAt).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : 'N/A',
     checkOutTime: item.checkOutAt ? new Date(item.checkOutAt).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : undefined,
     checkInLocation: (item.checkInLat != null && item.checkInLng != null && !isNaN(Number(item.checkInLat))) ? `${Number(item.checkInLat).toFixed(5)}, ${Number(item.checkInLng).toFixed(5)}` : 'Location unavailable',
     checkOutLocation: (item.checkOutLat != null && item.checkOutLng != null && !isNaN(Number(item.checkOutLat))) ? `${Number(item.checkOutLat).toFixed(5)}, ${Number(item.checkOutLng).toFixed(5)}` : undefined,
     checkInOdometerKm: 0, totalDistanceKm: Number(item.distanceKm || 0),
-    workingHours: item.checkOutAt ? `${((new Date(item.checkOutAt).getTime() - new Date(item.checkInAt).getTime()) / 3_600_000).toFixed(1)} hrs` : 'In progress',
-    status: item.status === 'HALF_DAY' ? 'Half Day' : item.status ? item.status.charAt(0) + item.status.slice(1).toLowerCase() : 'Present',
+    workingHours: item.checkOutAt && item.checkInAt ? `${Math.max(0, (new Date(item.checkOutAt).getTime() - new Date(item.checkInAt).getTime()) / 3_600_000).toFixed(1)} hrs` : item.status === 'ABSENT' ? 'N/A' : 'In progress',
+    status: item.status === 'ABSENT' ? 'Absent' : item.status === 'HALF_DAY' ? 'Half Day' : item.status ? item.status.charAt(0) + item.status.slice(1).toLowerCase() : 'Present',
   })) as AttendanceRecord[];
 };
 

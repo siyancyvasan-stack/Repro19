@@ -13,6 +13,10 @@ import { verifyPassword } from '../../lib/password.js';
 export const attendanceRouter = Router();
 attendanceRouter.use(authenticate);
 
+const sriLankaDateKey = (value = new Date()) => new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Colombo',
+}).format(value);
+
 const gpsFields = {
     latitude: z.number().min(-90).max(90).optional().nullable(),
     longitude: z.number().min(-180).max(180).optional().nullable(),
@@ -31,7 +35,7 @@ const checkoutGps = z.object({
 
 attendanceRouter.get('/status', authorize(Role.AGENT), async (req, res) => {
     const [[attendances], [profiles]] = await Promise.all([
-        db.query('SELECT * FROM Attendance WHERE agentId = ? AND checkOutAt IS NULL ORDER BY checkInAt DESC LIMIT 1', [req.auth.sub]),
+        db.query('SELECT * FROM Attendance WHERE agentId = ? AND tenantId = ? AND checkOutAt IS NULL ORDER BY checkInAt DESC LIMIT 1', [req.auth.sub, req.auth.tenantId]),
         db.query('SELECT status FROM AgentProfile WHERE userId = ?', [req.auth.sub])
     ]);
     const openAttendance = attendances[0];
@@ -52,10 +56,20 @@ attendanceRouter.get('/status', authorize(Role.AGENT), async (req, res) => {
 });
 
 attendanceRouter.get('/', authorize(Role.ADMIN, Role.MANAGER), async (req, res) => {
-    const date = req.query.date ? new Date(String(req.query.date)) : undefined;
-    let query = 'SELECT a.*, u.id as agent_id, u.name as agent_name, u.employeeCode as agent_employeeCode FROM Attendance a JOIN User u ON a.agentId = u.id WHERE a.tenantId = ?';
+    const requestedDate = req.query.date ? String(req.query.date).slice(0, 10) : undefined;
+    const todayKey = sriLankaDateKey();
+    const date = requestedDate || todayKey;
+    // Close only records left open from a previous Sri Lankan calendar day. This
+    // does not alter LocationPing rows, so route history and mileage remain intact.
+    await db.query(
+        'UPDATE Attendance SET checkOutAt = DATE_ADD(date, INTERVAL 1 DAY) WHERE tenantId = ? AND checkOutAt IS NULL AND date < ?',
+        [req.auth.tenantId, todayKey],
+    );
+
+    let query = 'SELECT a.*, u.id as agent_id, u.name as agent_name, u.employeeCode as agent_employeeCode FROM Attendance a JOIN User u ON a.agentId = u.id WHERE a.tenantId = ? AND u.tenantId = ? AND u.role = ?';
     const params = [req.auth.tenantId];
-    if (date) {
+    params.push(req.auth.tenantId, Role.AGENT);
+    if (requestedDate) {
         query += ' AND a.date = ?';
         params.push(date);
     }
@@ -67,6 +81,33 @@ attendanceRouter.get('/', authorize(Role.ADMIN, Role.MANAGER), async (req, res) 
         agent: { id: r.agent_id, name: r.agent_name, employeeCode: r.agent_employeeCode },
         agent_id: undefined, agent_name: undefined, agent_employeeCode: undefined
     }));
+
+    // Keep the existing table unchanged while returning a complete roster for
+    // the current day: agents without a record are represented as Absent.
+    if (!requestedDate || requestedDate === todayKey) {
+        const [agents] = await db.query(
+            'SELECT id, name, employeeCode FROM User WHERE tenantId = ? AND role = ? AND status = ? ORDER BY name ASC',
+            [req.auth.tenantId, Role.AGENT, 'ACTIVE'],
+        );
+        const presentAgentIds = new Set(result.filter((row) => String(row.date).slice(0, 10) === todayKey).map((row) => row.agentId));
+        for (const agent of agents) {
+            if (!presentAgentIds.has(agent.id)) {
+                result.push({
+                    id: `absent:${agent.id}:${todayKey}`,
+                    tenantId: req.auth.tenantId,
+                    agentId: agent.id,
+                    date: todayKey,
+                    agent: { id: agent.id, name: agent.name, employeeCode: agent.employeeCode },
+                    status: 'ABSENT',
+                    checkInAt: null,
+                    checkOutAt: null,
+                    checkInLat: null,
+                    checkInLng: null,
+                    distanceKm: 0,
+                });
+            }
+        }
+    }
     res.json(result);
 });
 
@@ -246,14 +287,14 @@ attendanceRouter.post(['/check-in', '/punch-in'], authorize(Role.AGENT), async (
         input.deviceTimestamp = input.timestamp;
     }
     const [existingRecords] = await db.query(
-        'SELECT * FROM Attendance WHERE agentId = ? AND checkOutAt IS NULL ORDER BY checkInAt DESC LIMIT 1',
-        [req.auth.sub]
+        'SELECT * FROM Attendance WHERE agentId = ? AND tenantId = ? AND checkOutAt IS NULL ORDER BY checkInAt DESC LIMIT 1',
+        [req.auth.sub, req.auth.tenantId]
     );
     if (existingRecords.length > 0)
         return res.json(existingRecords[0]);
         
     const now = new Date();
-    const date = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+    const date = sriLankaDateKey(now);
     
     const connection = await db.getConnection();
     await connection.beginTransaction();
@@ -264,7 +305,7 @@ attendanceRouter.post(['/check-in', '/punch-in'], authorize(Role.AGENT), async (
             ['ACTIVE', true, now, input.locationPermission, input.latitude ?? null, input.longitude ?? null, input.locationPermission === 'granted' ? 'ACTIVE' : 'INTERRUPTED', now, now, now, input.latitude ?? null, input.longitude ?? null, req.auth.sub]
         );
         
-        const [upsertCheck] = await connection.query('SELECT id FROM Attendance WHERE agentId = ? AND date = ?', [req.auth.sub, date]);
+        const [upsertCheck] = await connection.query('SELECT id FROM Attendance WHERE agentId = ? AND tenantId = ? AND date = ?', [req.auth.sub, req.auth.tenantId, date]);
         
         if (upsertCheck.length > 0) {
             record = upsertCheck[0];
@@ -337,7 +378,7 @@ attendanceRouter.post('/verify-password', authorize(Role.AGENT), async (req, res
 });
 
 const handleBreakStart = async (req, res) => {
-    const [attendances] = await db.query('SELECT * FROM Attendance WHERE agentId = ? AND checkOutAt IS NULL ORDER BY checkInAt DESC LIMIT 1', [req.auth.sub]);
+    const [attendances] = await db.query('SELECT * FROM Attendance WHERE agentId = ? AND tenantId = ? AND checkOutAt IS NULL ORDER BY checkInAt DESC LIMIT 1', [req.auth.sub, req.auth.tenantId]);
     const attendance = attendances[0];
     if (!attendance)
         return res.status(409).json({ error: { code: 'SHIFT_NOT_ACTIVE', message: 'Start your shift before taking a break.' } });
@@ -380,7 +421,7 @@ const handleBreakStart = async (req, res) => {
 };
 
 const handleBreakEnd = async (req, res) => {
-    const [attendances] = await db.query('SELECT * FROM Attendance WHERE agentId = ? AND checkOutAt IS NULL ORDER BY checkInAt DESC LIMIT 1', [req.auth.sub]);
+    const [attendances] = await db.query('SELECT * FROM Attendance WHERE agentId = ? AND tenantId = ? AND checkOutAt IS NULL ORDER BY checkInAt DESC LIMIT 1', [req.auth.sub, req.auth.tenantId]);
     const attendance = attendances[0];
     if (!attendance)
         return res.status(409).json({ error: { code: 'SHIFT_NOT_ACTIVE', message: 'No active shift.' } });
@@ -441,7 +482,7 @@ attendanceRouter.post(['/check-out', '/punch-out'], authorize(Role.AGENT), async
     if (!input.deviceTimestamp && input.timestamp) {
         input.deviceTimestamp = input.timestamp;
     }
-    const [records] = await db.query('SELECT * FROM Attendance WHERE agentId = ? AND checkOutAt IS NULL ORDER BY checkInAt DESC LIMIT 1', [req.auth.sub]);
+    const [records] = await db.query('SELECT * FROM Attendance WHERE agentId = ? AND tenantId = ? AND checkOutAt IS NULL ORDER BY checkInAt DESC LIMIT 1', [req.auth.sub, req.auth.tenantId]);
     const record = records[0];
     if (!record)
         return res.status(404).json({ error: { code: 'NO_OPEN_ATTENDANCE' } });

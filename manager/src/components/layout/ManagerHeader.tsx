@@ -57,8 +57,10 @@ export const ManagerHeader: React.FC<ManagerHeaderProps> = ({ onToggleMobileSide
         loadNotifications();
         window.dispatchEvent(new Event('reproutes:notifications-changed'));
       };
+      const refreshAttendance = () => window.dispatchEvent(new Event('reproutes:attendance-changed'));
       socket.on('notification:created', refreshRetailers);
       socket.on('sales:new-retailer', refreshRetailers);
+      socket.on('attendance:updated', refreshAttendance);
     }).catch(() => undefined);
     return () => {
       disposed = true;
