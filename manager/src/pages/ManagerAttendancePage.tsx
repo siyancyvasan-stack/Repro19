@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { io } from "socket.io-client";
 import { ManagerLayout } from "../components/layout/ManagerLayout";
 import { GlassCard } from "../components/common/GlassCard";
 import { Badge } from "../components/common/Badge";
@@ -19,6 +20,7 @@ import type { AttendanceRecord } from "../types";
 import { ExportButton } from "../components/common/ExportButton";
 import { ConfirmationDialog } from "../components/common/OverlayComponents";
 import { useToast } from "../context/ToastContext";
+import { ensureAccessToken, getAccessToken } from "../services/apiClient";
 
 export const ManagerAttendancePage: React.FC = () => {
   const [attendance, setAttendance] = useState<AttendanceRecord[]>([]);
@@ -37,10 +39,29 @@ export const ManagerAttendancePage: React.FC = () => {
     void refresh();
     const timer = window.setInterval(refresh, 15_000);
     window.addEventListener("reproutes:attendance-changed", refresh);
+    const configuredUrl = import.meta.env.VITE_TRACKING_SOCKET_URL?.trim();
+    const socketUrl = configuredUrl && configuredUrl !== "same-origin"
+      ? configuredUrl
+      : ((import.meta.env.VITE_API_URL as string | undefined)?.trim() || undefined);
+    let disposedSocket = false;
+    let socket: ReturnType<typeof io> | undefined;
+    void ensureAccessToken().then(() => {
+      if (disposedSocket) return;
+      socket = io(socketUrl, {
+        transports: ["websocket", "polling"],
+        withCredentials: true,
+        auth: (callback) => callback({ token: getAccessToken() ?? undefined }),
+        reconnection: true,
+        reconnectionAttempts: Infinity,
+      });
+      socket.on("attendance:updated", refresh);
+    }).catch(() => undefined);
     return () => {
       disposed = true;
+      disposedSocket = true;
       window.clearInterval(timer);
       window.removeEventListener("reproutes:attendance-changed", refresh);
+      socket?.disconnect();
     };
   }, []);
 

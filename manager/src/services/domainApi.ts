@@ -317,11 +317,14 @@ export const loadAttendance = async (fallback: AttendanceRecord[] = []) => {
     const raw = String(value ?? '');
     return /^\d{4}-\d{2}-\d{2}$/.test(raw) ? raw : raw.slice(0, 10);
   };
+  const colomboTime = (value: string | undefined) => value
+    ? new Intl.DateTimeFormat([], { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo' }).format(new Date(value))
+    : undefined;
   return rows.map((item) => ({
     id: item.id, agentId: item.agentId, agentName: item.agent?.name ?? item.agent_name ?? '',
     date: dateValue(item.date),
-    checkInTime: item.checkInAt ? new Date(item.checkInAt).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : 'N/A',
-    checkOutTime: item.checkOutAt ? new Date(item.checkOutAt).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : undefined,
+    checkInTime: colomboTime(item.checkInAt) ?? 'N/A',
+    checkOutTime: colomboTime(item.checkOutAt),
     checkInLocation: (item.checkInLat != null && item.checkInLng != null && !isNaN(Number(item.checkInLat))) ? `${Number(item.checkInLat).toFixed(5)}, ${Number(item.checkInLng).toFixed(5)}` : 'Location unavailable',
     checkOutLocation: (item.checkOutLat != null && item.checkOutLng != null && !isNaN(Number(item.checkOutLat))) ? `${Number(item.checkOutLat).toFixed(5)}, ${Number(item.checkOutLng).toFixed(5)}` : undefined,
     checkInOdometerKm: 0, totalDistanceKm: Number(item.distanceKm || 0),
