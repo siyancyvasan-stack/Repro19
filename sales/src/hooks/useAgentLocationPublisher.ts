@@ -24,9 +24,10 @@ export type LocationPublisherState =
   | 'tracking-active'
   | 'error';
 
-// Keep the manager map live while the agent is checked in. GPS callbacks are
-// still paced to avoid flooding the socket when a device emits fixes rapidly.
-const MINIMUM_UPLOAD_INTERVAL_MS = 5_000;
+// A GPS watcher is already controlled by the platform. Do not add an
+// application-level timer here: every valid fix must reach Socket.IO as soon
+// as it is received so a stopped agent remains at the actual stopping point.
+const MINIMUM_UPLOAD_INTERVAL_MS = 0;
 const MINIMUM_MOVEMENT_METERS = 0;
 const MAXIMUM_UPLOAD_ACCURACY_METERS = 500;
 let activeImmediateUploader: ((point: QueuedGpsPoint) => Promise<void>) | undefined;
@@ -124,6 +125,24 @@ export const useAgentLocationPublisher = (
     const uploadPoint = async (point: QueuedGpsPoint) => {
       await enqueueGpsPoint(point);
       const socket = socketRef.current;
+      if (socket?.connected) {
+        await new Promise<void>((resolve, reject) => {
+          socket.timeout(30_000).emit('tracking:update', point, (
+            timeoutError: Error | null,
+            response?: { ok?: boolean; error?: string },
+          ) => {
+            if (timeoutError || !response?.ok) {
+              reject(timeoutError ?? new Error(response?.error ?? 'GPS point was not accepted.'));
+              return;
+            }
+            void removeQueuedGpsPoints([point.clientPointId]).then(() => resolve(), reject);
+          });
+        });
+        if (!disposed) {
+          setState(latestFixHasPoorAccuracy ? 'poor-accuracy' : (isCheckedIn ? 'tracking-active' : 'connected'));
+        }
+        return;
+      }
       if (!socket?.connected) {
         try {
           await apiRequest('/api/v1/tracking/points/batch', {
