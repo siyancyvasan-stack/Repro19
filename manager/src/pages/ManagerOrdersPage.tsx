@@ -224,12 +224,13 @@ export const ManagerOrdersPage: React.FC = () => {
     void ensureAccessToken()
       .then(() => {
         socket = io(undefined, {
-          transports: ["websocket"],
+          transports: ["websocket", "polling"],
           withCredentials: true,
           auth: (callback) =>
             callback({ token: getAccessToken() ?? undefined }),
         });
         socket.on("factory:new-order", () => void refresh());
+        socket.on("factory:order-updated", () => void refresh());
       })
       .catch(() => undefined);
     return () => socket?.disconnect();

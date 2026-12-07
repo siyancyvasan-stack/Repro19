@@ -207,6 +207,16 @@ orderRouter.patch('/:id', authorize(Role.AGENT, Role.MANAGER, Role.ADMIN), async
 orderRouter.patch('/:id/status', authorize(Role.ADMIN, Role.MANAGER), async (req, res) => {
     const { status } = z.object({ status: z.nativeEnum(OrderStatus) }).parse(req.body);
     const id = String(req.params.id);
+    const [currentRows] = await db.query('SELECT id, status FROM `Order` WHERE id = ? AND tenantId = ? LIMIT 1', [id, req.auth.tenantId]);
+    const current = currentRows[0];
+    if (!current) return res.status(404).json({ error: { code: 'NOT_FOUND', message: 'Order not found.' } });
+    const allowed = {
+        [OrderStatus.PENDING]: [OrderStatus.APPROVED],
+        [OrderStatus.APPROVED]: [OrderStatus.IN_PRODUCTION],
+        [OrderStatus.IN_PRODUCTION]: [OrderStatus.DELIVERED],
+    };
+    if (!(allowed[current.status] ?? []).includes(status) && current.status !== status)
+        return res.status(409).json({ error: { code: 'INVALID_ORDER_TRANSITION', message: `Cannot change order from ${current.status} to ${status}.` } });
     
     const [result] = await db.query('UPDATE `Order` SET status = ? WHERE id = ? AND tenantId = ?', [status, id, req.auth.tenantId]);
     if (result.affectedRows === 0)
@@ -217,11 +227,12 @@ orderRouter.patch('/:id/status', authorize(Role.ADMIN, Role.MANAGER), async (req
     
     if (updated && status === OrderStatus.APPROVED) {
         await db.query(
-            'INSERT INTO Notification (id, tenantId, type, title, message) VALUES (?, ?, ?, ?)',
+            'INSERT INTO Notification (id, tenantId, type, title, message) VALUES (?, ?, ?, ?, ?)',
             [req.auth.tenantId, 'ORDER_APPROVED', 'Order approved', `${updated.id} is ready for factory review`]
         );
         req.app.get('io')?.to(`tenant:${req.auth.tenantId}:role:${Role.FACTORY_MANAGER}`).emit('factory:order-approved', updated);
     }
+    req.app.get('io')?.to(`tenant:${req.auth.tenantId}`).emit('factory:order-updated', updated);
     return res.json(updated);
 });
 

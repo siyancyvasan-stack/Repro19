@@ -259,7 +259,7 @@ export const loadOrders = async (fallback: Order[] = []) => {
     totalAmountLkr: Number(item.totalAmountLkr),
     time: new Date(item.createdAt).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
     date: new Date(item.createdAt).toISOString().slice(0, 10),
-    status: item.status.charAt(0) + item.status.slice(1).toLowerCase(),
+    status: ({ PENDING: 'Pending', APPROVED: 'Approved', IN_PRODUCTION: 'In Production', DELIVERED: 'Delivered' } as Record<string, string>)[item.status] ?? item.status,
     paymentTerm: item.paymentTerm, remarks: item.remarks,
     items: item.items.map((row: any) => ({
       id: row.id, productId: row.productId, productName: row.product?.name ?? '',
@@ -287,7 +287,9 @@ export const createOrder = async (input: {
 export const updateOrderStatus = (id: string, status: Order['status']) =>
   apiRequest(`/api/v1/orders/${id}/status`, {
     method: 'PATCH',
-    body: JSON.stringify({ status: status.toUpperCase() }),
+    body: JSON.stringify({ status: ({
+      Pending: 'PENDING', Approved: 'APPROVED', 'In Production': 'IN_PRODUCTION', Delivered: 'DELIVERED',
+    } as Record<string, string>)[status] ?? status.toUpperCase().replaceAll(' ', '_') }),
   });
 
 export const deleteOrder = (id: string) =>
