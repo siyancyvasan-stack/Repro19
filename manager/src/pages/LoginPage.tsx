@@ -57,6 +57,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({ portal }) => {
   const [otp, setOtp] = useState("");
   const [registrationBusy, setRegistrationBusy] = useState(false);
   const [biometricSupported, setBiometricSupported] = useState<boolean>();
+  const [passkeyRegistered, setPasskeyRegistered] = useState(() =>
+    Boolean(localStorage.getItem("tf_passkey_registered")),
+  );
   const [biometricBusy, setBiometricBusy] = useState(false);
   const [biometricMessage, setBiometricMessage] = useState("");
   const [showIntro, setShowIntro] = useState(false);
@@ -213,12 +216,6 @@ export const LoginPage: React.FC<LoginPageProps> = ({ portal }) => {
   ]);
 
   const handleBiometricLogin = async () => {
-    if (!localStorage.getItem("tf_passkey_registered")) {
-      setBiometricMessage(
-        "No fingerprint/passkey registered. Sign in with password and enable it in Settings.",
-      );
-      return;
-    }
     setBiometricBusy(true);
     setBiometricMessage("Biometric prompt opened");
     try {
@@ -227,6 +224,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({ portal }) => {
         redirectToDashboard(u);
       });
       setBiometricMessage("Login successful");
+      setPasskeyRegistered(true);
+      localStorage.setItem("tf_passkey_registered", "current-device-v1");
       showToast(
         "Welcome Back!",
         "Successfully authenticated to Reproutes.",
@@ -246,14 +245,20 @@ export const LoginPage: React.FC<LoginPageProps> = ({ portal }) => {
         setBiometricMessage("Network error");
       else if (name === "NotAllowedError")
         setBiometricMessage("User cancelled or fingerprint not recognized");
-      else if (name === "InvalidStateError")
+      else if (name === "InvalidStateError") {
+        setPasskeyRegistered(false);
+        localStorage.removeItem("tf_passkey_registered");
         setBiometricMessage("No fingerprint/passkey registered");
+      }
       else if (/too many/i.test(message))
         setBiometricMessage("Too many failed attempts");
       else if (/locked/i.test(message))
         setBiometricMessage("Device biometric locked");
-      else if (/revoked|expired/i.test(message))
+      else if (/revoked|expired/i.test(message)) {
+        setPasskeyRegistered(false);
+        localStorage.removeItem("tf_passkey_registered");
         setBiometricMessage("Credential expired or revoked");
+      }
       else setBiometricMessage(message || "Fingerprint not recognized");
     } finally {
       setBiometricBusy(false);
@@ -791,7 +796,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ portal }) => {
                         title={
                           biometricSupported === false
                             ? "Biometric login is not supported on this device"
-                            : localStorage.getItem("tf_passkey_registered")
+                            : passkeyRegistered
                               ? "Sign in with Fingerprint"
                               : "Set up fingerprint after password login"
                         }
@@ -806,7 +811,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ portal }) => {
                             ? "Verifying…"
                             : biometricSupported === false
                               ? "Passkey Unsupported"
-                              : localStorage.getItem("tf_passkey_registered")
+                              : passkeyRegistered
                                 ? "Sign in with Fingerprint"
                                 : "Set up fingerprint"}
                         </span>

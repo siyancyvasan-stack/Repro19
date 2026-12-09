@@ -78,6 +78,76 @@ invoiceRouter.get('/', async (req, res) => {
     res.json({ items, pagination: { page, limit, total, pages: Math.max(1, Math.ceil(total / limit)) } });
 });
 
+// Keep the detail lookup keyed by Invoice.id (the UUID returned by the list
+// endpoint). The formatted invoice number is for display only and is not the
+// primary key used by the database.
+invoiceRouter.get('/:id', async (req, res) => {
+    const invoiceId = String(req.params.id);
+    const [rows] = await db.query(
+        `SELECT i.*,
+                o.id AS o_id, o.shopName AS o_shopName, o.shopAddress AS o_shopAddress,
+                o.createdAt AS o_createdAt, o.paymentTerm AS o_paymentTerm, o.remarks AS o_remarks,
+                u.id AS u_id, u.name AS u_name, u.phone AS u_phone, u.email AS u_email,
+                s.id AS s_id, s.name AS s_name, s.ownerName AS s_ownerName,
+                s.address AS s_address, s.city AS s_city, s.district AS s_district,
+                s.phone AS s_phone, s.whatsappNumber AS s_whatsappNumber, s.email AS s_email
+         FROM Invoice i
+         LEFT JOIN \`Order\` o ON i.orderId = o.id
+         LEFT JOIN User u ON i.salespersonId = u.id
+         LEFT JOIN Shop s ON i.shopId = s.id
+         WHERE i.id = ? AND i.tenantId = ?
+         LIMIT 1`,
+        [invoiceId, req.auth.tenantId]
+    );
+    const invoice = rows[0];
+    if (!invoice) {
+        res.status(404).json({ error: { code: 'INVOICE_NOT_FOUND' } });
+        return;
+    }
+
+    invoice.order = invoice.o_id ? {
+        id: invoice.o_id, shopName: invoice.o_shopName, shopAddress: invoice.o_shopAddress,
+        createdAt: invoice.o_createdAt, paymentTerm: invoice.o_paymentTerm, remarks: invoice.o_remarks,
+        items: [],
+    } : null;
+    invoice.salesperson = invoice.u_id ? {
+        id: invoice.u_id, name: invoice.u_name, phone: invoice.u_phone, email: invoice.u_email,
+    } : null;
+    invoice.shop = invoice.s_id ? {
+        id: invoice.s_id, name: invoice.s_name, ownerName: invoice.s_ownerName,
+        address: invoice.s_address, city: invoice.s_city, district: invoice.s_district,
+        phone: invoice.s_phone, whatsappNumber: invoice.s_whatsappNumber, email: invoice.s_email,
+    } : null;
+
+    if (invoice.order) {
+        const [items] = await db.query(
+            `SELECT oi.*, p.id AS p_id, p.name AS p_name, p.sku AS p_sku,
+                    p.unitType AS p_unitType, p.pricePerCaseLkr AS p_pricePerCaseLkr,
+                    p.description AS p_description
+             FROM OrderItem oi
+             JOIN Product p ON oi.productId = p.id
+             WHERE oi.orderId = ? ORDER BY oi.id`,
+            [invoice.order.id]
+        );
+        invoice.order.items = items.map((item) => ({
+            id: item.id, orderId: item.orderId, productId: item.productId,
+            cases: item.cases, unitPrice: item.unitPrice, totalAmount: item.totalAmount,
+            product: {
+                id: item.p_id, name: item.p_name, sku: item.p_sku,
+                unitType: item.p_unitType, pricePerCaseLkr: item.p_pricePerCaseLkr,
+                description: item.p_description,
+            },
+        }));
+    }
+
+    const [payments] = await db.query(
+        'SELECT * FROM Payment WHERE invoiceId = ? ORDER BY paidAt DESC',
+        [invoiceId]
+    );
+    invoice.payments = payments;
+    res.json(invoice);
+});
+
 invoiceRouter.post('/:id/payments', async (req, res) => {
     const input = z.object({ amountLkr: z.coerce.number().positive(), method: z.enum(['CASH', 'CARD', 'BANK_TRANSFER', 'CREDIT']), reference: z.string().max(120).optional() }).parse(req.body);
     const invoiceId = String(req.params.id);

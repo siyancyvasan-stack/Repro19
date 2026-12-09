@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from "react";
+import React, { forwardRef, useState, useEffect, useCallback } from "react";
 import { Loader2, Search } from "lucide-react";
 import { FactoryPage } from "../../services/factoryApi";
 
@@ -53,20 +53,18 @@ export const Status = ({ value }: { value?: string }) => (
   </span>
 );
 
-export const Card = ({
-  children,
-  className = "",
-}: {
+export const Card = forwardRef<HTMLElement, {
   children: React.ReactNode;
   className?: string;
-  key?: React.Key;
-}) => (
+}>(({ children, className = "" }, ref) => (
   <section
+    ref={ref}
     className={`rounded-2xl border border-slate-200 bg-white shadow-sm ${className}`}
   >
     {children}
   </section>
-);
+));
+Card.displayName = "Card";
 
 export const Heading = ({
   icon: Icon,

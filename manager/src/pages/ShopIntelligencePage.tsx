@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { io } from "socket.io-client";
 import {
   AlertCircle,
   Banknote,
@@ -29,8 +30,9 @@ import {
   type PlannedStop,
 } from "../services/fieldIntelligenceApi";
 import { useToast } from "../context/ToastContext";
+import { ensureAccessToken, getAccessToken } from "../services/apiClient";
 
-const today = () => new Date().toISOString().slice(0, 10);
+const today = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Colombo" }).format(new Date());
 const money = (value: number) =>
   `LKR ${value.toLocaleString("en-LK", { maximumFractionDigits: 0 })}`;
 const time = (value?: string | null) =>
@@ -111,6 +113,28 @@ export const ShopIntelligencePage = () => {
   ]);
   useEffect(() => {
     void load();
+  }, [load]);
+  useEffect(() => {
+    let disposed = false;
+    let socket: ReturnType<typeof io> | undefined;
+    void ensureAccessToken().then(() => {
+      if (disposed) return;
+      const configured = (import.meta.env.VITE_TRACKING_SOCKET_URL as string | undefined)?.trim();
+      socket = io(configured && configured !== "same-origin" ? configured : undefined, {
+        transports: ["websocket", "polling"],
+        withCredentials: true,
+        auth: { token: getAccessToken() ?? undefined },
+        reconnection: true,
+        reconnectionAttempts: Infinity,
+      });
+      ["tracking:agent-location", "attendance:updated", "activity:updated", "factory:order-updated", "factory:new-order"].forEach((event) => {
+        socket?.on(event, () => void load());
+      });
+    }).catch(() => undefined);
+    return () => {
+      disposed = true;
+      socket?.disconnect();
+    };
   }, [load]);
   useEffect(() => {
     if (!selectedAgentId) {
@@ -262,7 +286,7 @@ export const ShopIntelligencePage = () => {
               className="input min-w-40"
             >
               <option value="">All route statuses</option>
-              <option value="IN_PROGRESS">In progress</option>
+              <option value="ACTIVE">In progress</option>
               <option value="COMPLETED">Completed</option>
               <option value="DEVIATED">Deviated</option>
             </select>

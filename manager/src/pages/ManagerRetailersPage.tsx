@@ -648,14 +648,14 @@ const AddDrawer = ({
   };
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-slate-950/70 p-3 backdrop-blur-sm sm:p-6"
+      className="fixed inset-0 z-50 flex items-center justify-center overflow-hidden bg-slate-950/70 p-2 backdrop-blur-sm sm:p-4"
       onMouseDown={(e) => e.target === e.currentTarget && !saving && close()}
     >
       <aside
         role="dialog"
         aria-modal="true"
         aria-labelledby="add-title"
-        className="my-auto flex max-h-[calc(100dvh-1.5rem)] w-full max-w-4xl flex-col overflow-hidden rounded-3xl bg-white shadow-2xl sm:max-h-[calc(100dvh-3rem)]"
+        className="flex h-[calc(100dvh-1rem)] w-full max-w-5xl flex-col overflow-hidden rounded-2xl bg-white shadow-2xl sm:h-[calc(100dvh-2rem)] sm:rounded-3xl"
       >
         <header className="sticky top-0 z-10 flex justify-between border-b bg-white/95 px-6 py-5 backdrop-blur">
           <div>
@@ -680,7 +680,7 @@ const AddDrawer = ({
             <X className="h-5" />
           </button>
         </header>
-        <form onSubmit={submit} className="grid min-h-0 flex-1 gap-5 overflow-y-auto p-5 sm:p-6 md:grid-cols-2">
+        <form onSubmit={submit} className="grid min-h-0 flex-1 gap-5 overflow-y-auto overscroll-contain p-5 pb-24 sm:p-6 sm:pb-28 md:grid-cols-2">
           {errors.form && (
             <div
               role="alert"

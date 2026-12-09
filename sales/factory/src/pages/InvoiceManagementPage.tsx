@@ -61,6 +61,9 @@ const formatInvoiceId = (id?: string) => {
   return id.slice(-7).padStart(7, "0");
 };
 
+const displayInvoiceNumber = (invoice: Pick<Invoice, "id" | "invoiceNumber">) =>
+  invoice.invoiceNumber || formatInvoiceId(invoice.id);
+
 const statusTone: Record<string, string> = {
   PAID: "border-emerald-200 bg-emerald-50 text-emerald-800",
   PENDING: "border-amber-200 bg-amber-50 text-amber-800",
@@ -109,7 +112,7 @@ export const InvoiceManagementContent = () => {
   }, [page, status]);
 
   const viewInvoice = (invoice: Invoice) => {
-    window.open(`/invoice/${invoice.id}`, "_blank", "noopener,noreferrer");
+    window.open(`/invoice/${encodeURIComponent(invoice.id)}`, "_blank", "noopener,noreferrer");
   };
 
   const pdf = async (invoice: Invoice, print = false) => {
@@ -397,9 +400,9 @@ export const InvoiceManagementContent = () => {
                     }`}
                   >
                     <td className="w-px whitespace-nowrap px-4 py-2.5">
-                      <span className="inline-flex rounded-lg border border-indigo-100 bg-indigo-50 px-2.5 py-1 font-mono text-xs font-black text-indigo-700">
-                        #{formatInvoiceId(invoice.id)}
-                      </span>
+                      <button type="button" onClick={() => viewInvoice(invoice)} className="inline-flex rounded-lg border border-indigo-100 bg-indigo-50 px-2.5 py-1 font-mono text-xs font-black text-indigo-700 hover:border-indigo-300 hover:bg-indigo-100">
+                        {displayInvoiceNumber(invoice)}
+                      </button>
                     </td>
                     <td className="px-4 py-2.5">
                       <div className="min-w-[180px]">
@@ -495,9 +498,9 @@ export const InvoiceManagementContent = () => {
               >
                 <div className="flex items-start justify-between gap-3">
                   <div>
-                    <span className="rounded-md bg-indigo-50 px-2 py-0.5 font-mono text-xs font-black text-indigo-700">
-                      #{formatInvoiceId(invoice.id)}
-                    </span>
+                    <button type="button" onClick={() => viewInvoice(invoice)} className="rounded-md bg-indigo-50 px-2 py-0.5 font-mono text-xs font-black text-indigo-700 hover:bg-indigo-100">
+                      {displayInvoiceNumber(invoice)}
+                    </button>
                     <h4 className="mt-1.5 font-extrabold text-slate-950 text-sm">
                       {invoice.order?.shopName}
                     </h4>

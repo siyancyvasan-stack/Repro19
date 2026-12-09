@@ -29,8 +29,12 @@ fieldIntelligenceRouter.get('/', async (req, res) => {
     let uQuery = 'SELECT u.id, u.name, u.avatarUrl, u.employeeCode, u.region FROM User u WHERE u.tenantId = ? AND u.role = ?';
     const uParams = [req.auth.tenantId, Role.AGENT];
     
-    uQuery += ' AND (EXISTS (SELECT 1 FROM Attendance a WHERE a.agentId = u.id AND a.checkInAt >= ? AND a.checkInAt < ?) OR EXISTS (SELECT 1 FROM AgentRoutePlan arp WHERE arp.agentId = u.id AND arp.date = ?))';
-    uParams.push(range.from, range.to, range.from);
+    // Keep the complete active sales roster visible. Attendance and route
+    // activity are optional for a given day; filtering them out here made the
+    // portal look empty and prevented managers from selecting an agent to
+    // inspect their visit history or live GPS state.
+    uQuery += ' AND u.status = ?';
+    uParams.push('ACTIVE');
     
     if (req.query.search) {
         const s = `%${req.query.search}%`;

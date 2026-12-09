@@ -16,6 +16,7 @@ import { Product, Shop } from "../types";
 import { ImageUploadField } from "../components/common/ImageUploadField";
 import { uploadProductImage, uploadShopImage } from "../services/domainApi";
 import { ExportButton } from "../components/common/ExportButton";
+import { ConfirmationDialog } from "../components/common/OverlayComponents";
 
 type CatalogTab = "products" | "shops";
 
@@ -52,6 +53,8 @@ export const ManagerProductsPage: React.FC = () => {
   const [saving, setSaving] = useState(false);
   const [productImage, setProductImage] = useState<File>();
   const [shopImage, setShopImage] = useState<File>();
+  const [pendingDelete, setPendingDelete] = useState<Product | null>(null);
+  const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
     Promise.all([loadProducts([]), loadShops([])])
@@ -133,14 +136,19 @@ export const ManagerProductsPage: React.FC = () => {
     }
   };
 
-  const handleDeleteProduct = async (product: Product) => {
-    if (!window.confirm(`Archive ${product.name}? Existing orders will be preserved.`)) return;
+  const handleDeleteProduct = async () => {
+    if (!pendingDelete || deleting) return;
+    const product = pendingDelete;
+    setDeleting(true);
     try {
       await deleteProduct(product.id);
       setProducts((current) => current.filter((item) => item.id !== product.id));
       showToast("Product Archived", `${product.name} is no longer available for new orders.`, "success");
+      setPendingDelete(null);
     } catch (error) {
       showToast("Product Not Archived", error instanceof Error ? error.message : "Please try again.", "error");
+    } finally {
+      setDeleting(false);
     }
   };
 
@@ -154,16 +162,24 @@ export const ManagerProductsPage: React.FC = () => {
       );
       return;
     }
+    const phone = shopForm.phone.trim();
+    if (!/^\+?[0-9][0-9\s()-]{6,19}$/.test(phone)) {
+      showToast("Invalid Contact Number", "Enter a valid phone number with 7–20 digits.", "error");
+      return;
+    }
     setSaving(true);
     try {
       const created = await createShop({
         name: shopForm.name.trim(),
         ownerName: shopForm.ownerName.trim(),
-        phone: shopForm.phone.trim(),
+        phone,
         address: shopForm.address.trim(),
         city: shopForm.city.trim(),
         routeGroup: shopForm.routeGroup.trim(),
         outstandingBalanceLkr: Number(shopForm.outstandingBalanceLkr || 0),
+        paymentMethod: shopForm.paymentMethod as "CASH" | "CARD" | "BANK_TRANSFER" | "CREDIT",
+        paymentTerms: shopForm.paymentTerms.trim(),
+        creditLimitLkr: Number(shopForm.creditLimitLkr || 0),
       });
       const uploaded = await uploadShopImage(
         created.id,
@@ -332,7 +348,7 @@ export const ManagerProductsPage: React.FC = () => {
               </div>
               <div className="flex justify-end gap-2 border-t border-slate-300/70 pt-3">
                 <button type="button" onClick={() => openProductEditor(product)} className="inline-flex items-center gap-1 rounded-lg border border-cyan-300 bg-cyan-50 px-3 py-2 text-xs font-bold text-cyan-700 hover:bg-cyan-100"><Pencil className="h-3.5 w-3.5" /> Edit</button>
-                <button type="button" onClick={() => void handleDeleteProduct(product)} className="inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-bold text-rose-700 hover:bg-rose-100"><Trash2 className="h-3.5 w-3.5" /> Delete</button>
+                <button type="button" onClick={() => setPendingDelete(product)} className="inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-bold text-rose-700 hover:bg-rose-100"><Trash2 className="h-3.5 w-3.5" /> Delete</button>
               </div>
             </GlassCard>
           ))}
@@ -636,6 +652,15 @@ export const ManagerProductsPage: React.FC = () => {
           />
         </form>
       </Modal>
+      <ConfirmationDialog
+        isOpen={Boolean(pendingDelete)}
+        onClose={() => !deleting && setPendingDelete(null)}
+        onConfirm={handleDeleteProduct}
+        busy={deleting}
+        title="Archive product?"
+        description={`Archive ${pendingDelete?.name ?? "this product"}? Existing orders will be preserved.`}
+        confirmLabel="Archive product"
+      />
     </ManagerLayout>
   );
 };

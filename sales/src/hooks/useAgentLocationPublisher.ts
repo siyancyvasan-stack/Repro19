@@ -230,7 +230,7 @@ export const useAgentLocationPublisher = (
       setState('requesting-permission');
       watcher ??= createSingleGpsWatcher(navigator.geolocation, handlePosition, handlePositionError, {
         enableHighAccuracy: true,
-        maximumAge: 2_000,
+        maximumAge: 0,
         timeout: GPS_TIMEOUT_MS,
       });
       watcher.start();
@@ -255,7 +255,6 @@ export const useAgentLocationPublisher = (
     };
 
     const handleVisibilityChange = () => {
-      if (document.visibilityState !== 'visible') return;
       if (isCheckedIn) restartPositionWatcher();
       recoverConnection();
     };

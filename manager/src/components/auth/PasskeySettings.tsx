@@ -8,12 +8,14 @@ import {
   supportsBiometricLogin,
 } from '../../services/authApi';
 import { useToast } from '../../context/ToastContext';
+import { ConfirmationDialog } from '../common/OverlayComponents';
 
 export const PasskeySettings = () => {
   const { showToast } = useToast();
   const [supported, setSupported] = useState<boolean>();
   const [devices, setDevices] = useState<PasskeyDevice[]>([]);
   const [busy, setBusy] = useState(false);
+  const [pendingRemove, setPendingRemove] = useState<PasskeyDevice | null>(null);
 
   const refresh = () => loadPasskeyDevices().then(setDevices);
 
@@ -44,13 +46,22 @@ export const PasskeySettings = () => {
     }
   };
 
-  const remove = async (device: PasskeyDevice) => {
-    if (!window.confirm(`Remove ${device.deviceName}?`)) return;
-    await removePasskeyDevice(device.credentialId);
-    const remaining = devices.filter((item) => item.credentialId !== device.credentialId);
-    setDevices(remaining);
-    if (!remaining.length) localStorage.removeItem('tf_passkey_registered');
-    showToast('Device Removed', 'Its biometric credential has been revoked.', 'info');
+  const remove = async () => {
+    if (!pendingRemove || busy) return;
+    const device = pendingRemove;
+    setBusy(true);
+    try {
+      await removePasskeyDevice(device.credentialId);
+      const remaining = devices.filter((item) => item.credentialId !== device.credentialId);
+      setDevices(remaining);
+      if (!remaining.length) localStorage.removeItem('tf_passkey_registered');
+      setPendingRemove(null);
+      showToast('Device Removed', 'Its biometric credential has been revoked.', 'success');
+    } catch (error) {
+      showToast('Device Removal Failed', error instanceof Error ? error.message : 'Unable to remove this device.', 'error');
+    } finally {
+      setBusy(false);
+    }
   };
 
   return (
@@ -87,13 +98,23 @@ export const PasskeySettings = () => {
                 </p>
               </div>
             </div>
-            <button type="button" onClick={() => void remove(device)} className="p-2 rounded-lg text-rose-400 bg-rose-500/10" title="Remove device">
+            <button type="button" onClick={() => setPendingRemove(device)} className="p-2 rounded-lg text-rose-400 bg-rose-500/10" title="Remove device">
               <Trash2 className="w-4 h-4" />
             </button>
           </div>
         ))}
         {!devices.length && <p className="text-xs text-slate-500">No fingerprint/passkey registered.</p>}
       </div>
+      <ConfirmationDialog
+        isOpen={Boolean(pendingRemove)}
+        onClose={() => !busy && setPendingRemove(null)}
+        onConfirm={remove}
+        busy={busy}
+        destructive
+        title="Remove passkey?"
+        description={`Remove ${pendingRemove?.deviceName ?? 'this device'}? Its biometric credential will be revoked.`}
+        confirmLabel="Remove device"
+      />
     </div>
   );
 };

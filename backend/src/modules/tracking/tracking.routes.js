@@ -100,7 +100,7 @@ trackingRouter.get('/latest', authorize(Role.ADMIN, Role.MANAGER, Role.FACTORY_M
     );
     
     const [profiles] = await db.query(
-        'SELECT p.userId, p.status, p.shiftActive, p.lastHeartbeatAt, p.lastLocationAt, p.locationPermission, p.latitude, p.longitude, p.batteryLevel, p.lastSpeedKmH, p.trackingState, p.trackingStateAt, p.lastMovementAt, p.idleSince FROM AgentProfile p JOIN User u ON p.userId = u.id WHERE u.tenantId = ? AND u.role = ?',
+        'SELECT p.userId, p.status, p.shiftActive, p.lastHeartbeatAt, p.lastLocationAt, p.locationPermission, p.latitude, p.longitude, p.batteryLevel, p.lastSpeedKmH, p.trackingState, p.trackingStateAt, p.lastMovementAt, p.idleSince, p.destinationName, p.destinationAddress, p.destinationLat, p.destinationLng FROM AgentProfile p JOIN User u ON p.userId = u.id WHERE u.tenantId = ? AND u.role = ?',
         [req.auth.tenantId, Role.AGENT]
     );
     
@@ -166,6 +166,16 @@ trackingRouter.get('/latest', authorize(Role.ADMIN, Role.MANAGER, Role.FACTORY_M
                 workDistanceKm: attendance?.workDistanceKm ?? 0,
                 breakDistanceKm: attendance?.breakDistanceKm ?? 0,
                 gpsCoverage: attendance?.gpsCoverage ?? 0,
+                destination: profile.destinationLat != null && profile.destinationLng != null &&
+                    Number.isFinite(Number(profile.destinationLat)) && Number.isFinite(Number(profile.destinationLng)) &&
+                    !(Number(profile.destinationLat) === 0 && Number(profile.destinationLng) === 0)
+                    ? {
+                        lat: Number(profile.destinationLat),
+                        lng: Number(profile.destinationLng),
+                        label: profile.destinationName ?? 'Assigned sales shop',
+                    }
+                    : undefined,
+                destinationAddress: profile.destinationAddress ?? undefined,
                 deviceTimestamp: latest?.deviceRecordedAt ? new Date(latest.deviceRecordedAt).toISOString() : (latest?.recordedAt ? new Date(latest.recordedAt).toISOString() : undefined),
                 serverReceivedAt: latest?.recordedAt ? new Date(latest.recordedAt).toISOString() : undefined,
                 lastUpdatedAt: latest?.deviceRecordedAt ? new Date(latest.deviceRecordedAt).toISOString() : (latest?.recordedAt ? new Date(latest.recordedAt).toISOString() : undefined),

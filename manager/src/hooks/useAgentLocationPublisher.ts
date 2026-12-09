@@ -24,9 +24,10 @@ export type LocationPublisherState =
   | 'tracking-active'
   | 'error';
 
-// Keep the manager map live while the agent is checked in. GPS callbacks are
-// still paced to avoid flooding the socket when a device emits fixes rapidly.
-const MINIMUM_UPLOAD_INTERVAL_MS = 5_000;
+// Forward every accepted device fix immediately. The browser/device controls
+// how often GPS fixes are produced; this layer must not replace that with a
+// slower timer or simulated movement.
+const MINIMUM_UPLOAD_INTERVAL_MS = 0;
 const MINIMUM_MOVEMENT_METERS = 0;
 const MAXIMUM_UPLOAD_ACCURACY_METERS = 500;
 let activeImmediateUploader: ((point: QueuedGpsPoint) => Promise<void>) | undefined;
@@ -211,7 +212,7 @@ export const useAgentLocationPublisher = (
       setState('requesting-permission');
       watcher ??= createSingleGpsWatcher(navigator.geolocation, handlePosition, handlePositionError, {
         enableHighAccuracy: true,
-        maximumAge: 2_000,
+        maximumAge: 0,
         timeout: GPS_TIMEOUT_MS,
       });
       watcher.start();
@@ -236,7 +237,10 @@ export const useAgentLocationPublisher = (
     };
 
     const handleVisibilityChange = () => {
-      if (document.visibilityState !== 'visible') return;
+      // Keep the native watch active across foreground/background transitions
+      // where the platform permits it, and reconnect as soon as the page is
+      // visible again. Browsers may suspend background tabs; no fake point is
+      // emitted during that suspension.
       if (isCheckedIn) restartPositionWatcher();
       recoverConnection();
     };
