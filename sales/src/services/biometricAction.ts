@@ -20,9 +20,11 @@ export const performBiometricAction = async <User extends { id: string }, Device
   if (!dependencies.supported()) {
     throw new Error('Fingerprint authentication is not supported by this browser.');
   }
-  if (!await dependencies.platformAvailable()) {
-    throw new Error('Fingerprint is unavailable here. Use a phone with screen lock enabled or configure Windows Hello.');
-  }
+  // platformAuthenticatorIsAvailable() is only a capability hint. Android
+  // WebView and some Chrome versions report false even though the WebAuthn
+  // ceremony can still open the device fingerprint/PIN prompt. Do not block
+  // the real ceremony based on that unreliable preflight check.
+  await dependencies.platformAvailable().catch(() => false);
   const devices = await dependencies.loadDevices();
   if (!devices.length) {
     onProgress('registering');
